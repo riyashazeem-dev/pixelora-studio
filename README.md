@@ -1,4 +1,64 @@
 # Pixelora Studio
+
+### Creative Design Studio & Interactive Portfolio
+
+[![Live Website](https://img.shields.io/badge/Live-Website-6759CE?style=for-the-badge)](https://riyashazeem-dev.github.io/pixelora-studio/)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-181717?logo=github)
+
+## About the Project
+
+Pixelora Studio is a creative design studio website
+showcasing creative services, portfolio artwork,
+design packages and an interactive project
+enquiry experience.
+
+## Live Website
+
+[Visit Pixelora Studio](https://riyashazeem-dev.github.io/pixelora-studio/)
+
+## Features
+
+- Interactive portfolio gallery
+- Portfolio category filtering
+- Creative design services
+- Design packages and shopping bag
+- Project enquiry system
+- Client dashboard demo
+- Admin dashboard demo
+- Responsive website layout
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Browser Local Storage
+- GitHub Pages
+
+## Project Structure
+
+    pixelora-studio/
+    ├── index.html
+    ├── style.css
+    ├── studio.js
+    ├── assets/
+    └── README.md
+
+## Project Status
+
+Deployed as a frontend demonstration.
+Production authentication, database, email and
+payment integrations are not connected.
+
+---
+
+© 2026 Pixelora Studio. All rights reserved.
+
+# Pixelora Studio
 Extract the ZIP and double-click index.html. Keep style.css, studio.js and assets beside it. All artwork is local. No installation is required.
 
 ## Publish
